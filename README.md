@@ -7,21 +7,20 @@ A custom real-time **Security Operations Center (SOC)** home-lab dashboard and h
 ## 📸 Screenshots
 
 ### Cyber Glassmorphism Web Dashboard
-![Dashboard Overview](pictures/dashboard.jpg)
+![Dashboard Overview](Pictures/dashboard.jpg.png)
 
 ### Top Attacker IPs
-![Top Attacker IPs](pictures/top-ips.png)
+![Top Attacker IPs](Pictures/top-ips.png.png)
 
 ### Live Security Events (Root Privilege & Auth Telemetry)
-![Root Privilege Events](pictures/root-events.png)
-![Auth & SSH Events](pictures/auth-events.png)
+![Root Privilege Events](Pictures/root-events.png.png)
+![Auth & SSH Events](Pictures/auth-events.png.png)
 
 ### ESP32 Pocket SOC Monitor (Normal & Critical Alert Mode)
-![ESP32 Hardware Setup](pictures/esp32-setup.jpeg)
-![ESP32 Normal Mode](pictures/esp32-normal.jpeg)
-![ESP32 Critical Alert](pictures/esp32-alert.jpeg)
-![ESP32 Alert Blink](pictures/esp32-blink.jpeg)
-
+![ESP32 Hardware Setup](Pictures/esp32-setup.jpeg.jpeg)
+![ESP32 Normal Mode](Pictures/esp32-normal.jpeg.jpeg)
+![ESP32 Critical Alert](Pictures/esp32-alert.jpeg.jpeg)
+![ESP32 Alert Blink](Pictures/esp32-blink.jpeg.jpeg)
 ---
 
 ## 🏗️ Architecture
